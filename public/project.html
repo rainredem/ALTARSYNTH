@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="В первой версии я придумала ритуал для переноса дедлайна. В синтезаторе можно буквально отложить звон колокола. Ритм ударов при этом сохраняется."><title>Altar Synth — проект</title><link rel="icon" href="seal.svg"><style>:root{--bg:#181518;--fg:#f4e3c9;--border:#53474a;--rule:#eabc80}
+* {box-sizing:border-box}
+body {margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 Georgia,serif}
+main {max-width:1280px;margin:auto;padding:20px clamp(14px,4vw,60px) 50px}
+header,nav,.links {display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+header {justify-content:space-between;margin-bottom:32px}
+h1 {margin:0;font:normal 24px Georgia,serif}
+a {color:inherit;text-underline-offset:.2em}
+nav,.links {font:15px/1.55 Consolas,monospace}
+section {margin-bottom:clamp(36px,6vw,80px);container-type:inline-size}
+.slide {border:1px solid var(--border);padding:3.2% 4.5% 4.5%;display:grid;align-content:start;gap:2.1cqw}
+h2 {margin:0;font:normal clamp(30px,5cqw,74px)/1.05 Georgia,serif;letter-spacing:-.04em;border-bottom:1px solid var(--rule);padding-bottom:1.75cqw}
+.body {display:grid;gap:2.5cqw;align-items:center}
+p {margin:0;font:normal clamp(15px,1.9cqw,28px)/1.42 Consolas,monospace}
+img,video {display:block;width:100%;height:auto;max-height:68vh;object-fit:contain}
+.links {margin-top:8px}
+.altar .body {grid-template-columns:0.91fr 1.15fr}
+.altar .body p {grid-row:1;align-self:start;padding-top:3cqw}
+.altar .media {grid-column:2;grid-row:1}
+.pent .slide {min-height:53cqw}
+@media(max-width:640px) {main{padding-top:14px}.slide{padding:18px 14px;gap:16px}.altar .body,.pent .body{display:flex;flex-direction:column;align-items:stretch;gap:16px}.body p{padding:0!important}header{margin-bottom:18px}nav,.links{font-size:13px}}</style></head>
+<body class="altar"><main><header><h1>Altar Synth</h1><nav aria-label="Материалы проекта"><a href="./">Инструмент</a><a href="https://www.figma.com/slides/L0QWFukr2HhaMGxROinabz">Презентация в Figma</a></nav></header>
+<section><div class="slide"><h2>Altar Synth</h2><div class="body"><img class="media" src="presentation/cover.jpg" alt="Два кольца шагов с огнём в центре."><p>Два голоса и двенадцать шагов.</p></div></div><div class="links"><a href="./">Открыть инструмент</a></div></section>
+<section><div class="slide"><h2>Перенести дедлайн</h2><div class="body"><img class="media" src="presentation/idea.jpg" alt="Костёр из исходной версии инструмента." loading="lazy"><p>В первой версии я придумала ритуал для переноса дедлайна. В синтезаторе можно буквально отложить звон колокола. Ритм ударов при этом сохраняется.</p></div></div></section>
+<section><div class="slide"><h2>Сдвиг звона</h2><div class="body"><img class="media" src="presentation/shift.jpg" alt="Два положения внутреннего кольца до и после сдвига." loading="lazy"><p>Одно нажатие сдвигает все ноты колокола на одну восьмую. После двенадцати нажатий звон возвращается на исходные шаги.</p></div></div></section>
+<section><div class="slide"><h2>Пульс и звон</h2><div class="body"><img class="media" src="presentation/voices.jpg" alt="Пульс отмечен точками, звон ромбами." loading="lazy"><p>Внешнее кольцо задаёт низкий удар с эхом слева. Внутреннее — колокол с реверберацией справа. Нажатие на сектор меняет ноту на паузу и обратно.</p></div></div></section>
+<section><div class="slide"><h2>Игра с клавиатуры</h2><div class="body"><img class="media" src="presentation/keys.jpg" alt="Фрагмент клавиатуры для баса, аккордов и верхнего голоса." loading="lazy"><p>Клавиши 4–6 дают бас, 7 и 8 — аккорды, 9 и 0 — верхние ноты. Шум огня включается клавишей 2, ветер звучит, пока удерживаешь 3.</p></div></div></section>
+<section><div class="slide"><h2>Эскиз интерфейса</h2><div class="body"><img class="media" src="presentation/sketch.jpg" alt="Панель сдвига и трёх эффектов." loading="lazy"><p>Пульс отмечен точкой, звон — ромбом. Заполненные сектора обозначают ноты. Справа находятся сдвиг партии и три регулятора эффектов.</p></div></div><div class="links"><a href="https://www.figma.com/design/bioEB910j5KqlgK7P9QRr5">Открыть эскиз в Figma</a></div></section>
+<section><div class="slide"><h2>Играть в браузере</h2><div class="body"><img class="media" src="presentation/site.jpg" alt="Интерфейс с кольцами шагов, эффектами и клавишами." loading="lazy"><p>Кнопка «Играть» запускает обе партии. Во время игры можно менять темп, включать шаги и добавлять звуки с клавиатуры.</p></div></div><div class="links"><a href="./">Открыть инструмент</a></div></section>
+<section><div class="slide"><h2>Скринкаст исполнения</h2><div class="body"><video class="media" controls playsinline preload="metadata" poster="presentation/performance.jpg" aria-label="Запись исполнения на Altar Synth."><source src="set.mp4" type="video/mp4"><a href="set.mp4">Открыть MP4</a></video><p>Я начинаю с шума огня, ввожу пульс и бас. Затем сдвигаю звон, добавляю удары и играю мелодию поверх аккордов.</p></div></div><div class="links"><a href="set.html">Открыть плеер</a><a href="set.mp4">Открыть MP4</a></div></section>
+<section><div class="slide"><h2>Код на GitHub</h2><div class="body"><img class="media" src="presentation/code.jpg" alt="Цепочка задержки и стереопанорамы низкого голоса." loading="lazy"><p>Интерфейс собран на React. Tone.js синтезирует голоса и отсчитывает шаги. Для звука, секвенсора и клавиш выделены отдельные файлы.</p></div></div><div class="links"><a href="https://github.com/rainredem/ALTARSYNTH">Открыть репозиторий</a></div></section></main></body></html>

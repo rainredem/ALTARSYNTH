@@ -6,6 +6,8 @@
 
 [Инструмент](https://rainredem.github.io/ALTARSYNTH/) · [Исполнение](https://rainredem.github.io/ALTARSYNTH/set.html) · [MP4](https://rainredem.github.io/ALTARSYNTH/set.mp4) · [Эскиз](https://www.figma.com/design/bioEB910j5KqlgK7P9QRr5)
 
+[Страница проекта](https://rainredem.github.io/ALTARSYNTH/project.html) · [Презентация в Figma](https://www.figma.com/slides/L0QWFukr2HhaMGxROinabz)
+
 ## Управление
 
 Нажмите «Играть». Внешнее кольцо задаёт низкие удары, внутреннее — звон. Нажатие на сектор меняет ноту на паузу и обратно. Кнопка «На шаг позже» сдвигает весь рисунок звона на одну восьмую. Через 12 нажатий он возвращается в исходное положение.
